@@ -1,4 +1,4 @@
-# Jyoti - AI Interview Assistant
+https://intervieew.vercel.app/
 
 ## Quick Start
 
